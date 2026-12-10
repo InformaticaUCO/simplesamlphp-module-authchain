@@ -15,8 +15,11 @@ declare(strict_types=1);
 
 namespace SimpleSAML\Module\authchain\Auth\Source;
 
+use SensitiveParameter;
 use SimpleSAML\Assert\Assert;
-use SimpleSAML\{Auth, Error, Logger};
+use SimpleSAML\Auth;
+use SimpleSAML\Error;
+use SimpleSAML\Logger;
 use SimpleSAML\Module\core\Auth\UserPassBase;
 
 use function is_subclass_of;
@@ -52,7 +55,7 @@ class AuthChain extends UserPassBase
     /**
      * @return array<mixed>
      */
-    protected function login(string $username, string $password): array
+    protected function login(string $username, #[SensitiveParameter] string $password): array
     {
         $lastError = false;
 
