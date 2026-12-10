@@ -16,7 +16,8 @@ declare(strict_types=1);
 namespace Tests\SimpleSAML\Module\authchain\Auth\Source;
 
 use PHPUnit\Framework\TestCase;
-use SimpleSAML\{Configuration, Error};
+use SimpleSAML\Configuration;
+use SimpleSAML\Error;
 use SimpleSAML\Module\authchain\Auth\Source\AuthChain;
 
 class AuthChainTest extends TestCase
