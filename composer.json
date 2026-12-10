@@ -26,7 +26,8 @@
         "simplesamlphp/simplesamlphp": "^2.2"
     },
     "require-dev": {
-        "simplesamlphp/simplesamlphp-test-framework": "^1.6"
+        "informaticauco/simplesamlphp-sandbox": "^1.0",
+        "simplesamlphp/simplesamlphp-test-framework": "^1.11"
     },
     "config": {
         "allow-plugins": {
